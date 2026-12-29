@@ -1,0 +1,187 @@
+[button:
+]
+# Battle Draft
+[button:
+] [button:
+]
+[button: PLAYER] [button: ACHIEVEMENTS] [button: LEADERBOARD]
+YOU
+You
+[button:
+]
+0 pts
+[button: Rookie ›]
+[button: Play Match]
+[button: BOT · Easy] [button: BOT · Medium] [button: BOT · Hard]
+[button: Friendly match]
+[hidden] 2 devices: create a room, send the code to your friend. Both draft the same 2:00 — squads stay hidden until both submit.
+[hidden] [button: Create room]
+[hidden] [input text: ENTER CODE]
+[hidden] [button: Join room]
+Season info
+Dec 28 – Jan 27
+Win matches to climb from Rookie — €100M · 2:00 draft · 4-3-3
+Power-ups
+[button:
+5x All-in
+Go all-in on your strongest categories — chemistry links add up to +8 to every attribute.
+] [button:
+10x Re-roll
+Re-roll the player list while drafting to shuffle who you see first.
+]
+How it works
+1
+Draft in 2:00
+Tap a + on the pitch and pick. €100M budget, 4-3-3, no duplicates.
+€100M
+2
+Link chemistry
+Connected teammates: same club +2, same league +1. Bonus capped at +8.
++8 max
+3
+Win the battle
+Attacking, Technical, Tactical, Defending, Creativity — first to 3 takes it.
+3 / 5
+[hidden] ## Your room
+[hidden] Send this code to your friend. The draft starts automatically when they join.
+[hidden] ·····
+[hidden] Connecting…
+[hidden] [button: Copy invite link] [button: Cancel]
+[hidden] YOU
+[hidden] ## Finding opponent…
+[hidden] Searching for an opponent near your rating.
+[hidden] 0:00
+[hidden] [button: Cancel]
+[hidden] YOU
+[hidden] 0 pts
+[hidden] Rookie
+[hidden] BOT
+[hidden] 0 pts
+[hidden] Rating 1000
+[hidden] Playing against BOT · Medium
+[hidden] ## OPPONENT FOUND!
+[hidden] €100M each · 2:00 draft · squads hidden
+[hidden] 3
+[hidden] ## Choose players
+[hidden] Budget: €100.0 M
+[hidden] [button: Chemistry +0]
+[hidden] 4-3-3
+[hidden] [button:
+[hidden] +
+[hidden] GK
+[hidden] ] [button:
+[hidden] +
+[hidden] LB
+[hidden] ] [button:
+[hidden] +
+[hidden] CB
+[hidden] ] [button:
+[hidden] +
+[hidden] CB
+[hidden] ] [button:
+[hidden] +
+[hidden] RB
+[hidden] ] [button:
+[hidden] +
+[hidden] CDM
+[hidden] ] [button:
+[hidden] +
+[hidden] CM
+[hidden] ] [button:
+[hidden] +
+[hidden] CM
+[hidden] ] [button:
+[hidden] +
+[hidden] LW
+[hidden] ] [button:
+[hidden] +
+[hidden] ST
+[hidden] ] [button:
+[hidden] +
+[hidden] RW
+[hidden] ]
+[hidden] spent €0M
+[hidden] 0/11 picked
+[hidden] YOU
+[hidden] 0 pts
+[hidden] VS BOT · Medium
+[hidden] BOT
+[hidden] 0 pts
+[hidden] 2:00
+[hidden] 2:00
+[hidden] [button: Auto] [button: Clear] [button: Next (0/11)]
+[hidden] Budget: €0.0 M
+[hidden] ## Your players for this match
+[hidden] POS
+[hidden] VAL
+[hidden] ATT
+[hidden] TEC
+[hidden] TAC
+[hidden] DEF
+[hidden] CRE
+[hidden] 2:00
+[hidden] 2:00
+[hidden] [button: Next]
+[hidden] ## Team locked ✓
+[hidden] Waiting for opponent to finish drafting…
+[hidden] YOU
+[hidden] You
+[hidden] Chemistry +0
+[hidden] VS
+[hidden] BOT
+[hidden] BOT
+[hidden] drafting…
+[hidden] Battle · You – BOT
+[hidden] YOU
+[hidden] You
+[hidden] 0 pts
+[hidden] 0 - 0
+[hidden] BOT
+[hidden] BOT
+[hidden] 0 pts
+[hidden] ### Team attributes
+[hidden] You
+[hidden] BOT
+[hidden] [button: Skip animation ⏭]
+[hidden] [button: End] [button: New match]
+[hidden] Leaderboard · this session
+[hidden] Divisions
+[hidden] Bronze
+[hidden] 0–999
+[hidden] Silver
+[hidden] 1000–1199
+[hidden] Gold
+[hidden] 1200–1399
+[hidden] Platinum
+[hidden] 1400–1599
+[hidden] Diamond
+[hidden] 1600–1799
+[hidden] Elite
+[hidden] 1800–1999
+[hidden] Champion
+[hidden] 2000+
+[hidden] Match history · this session
+[hidden] YOU
+[hidden] You
+[hidden] Silver · Rating 1000
+[hidden] 0 pts
+[hidden] Settings
+[hidden] Default opponent
+[hidden] Used when you tap Find opponent
+[hidden] [select: = BOT · Easy | BOT · Medium* | BOT · Hard]
+[hidden] How to play
+[hidden] Rules, chemistry and battle scoring
+[hidden] [button: Open]
+[hidden] [button:
+[hidden] Home] [button:
+[hidden] Leaderboard] [button:
+[hidden] History] [button:
+[hidden] Profile]
+[hidden] ## Victory!
+[hidden] YOU
+[hidden] 0 pts
+[hidden] ›
+[hidden] BOT
+[hidden] 0 pts
+[hidden] Points
+[hidden] [button: New match] [button: Share result ⤴] [button: View squads]

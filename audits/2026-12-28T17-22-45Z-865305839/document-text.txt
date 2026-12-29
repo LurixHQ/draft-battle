@@ -1,0 +1,173 @@
+[button:
+]
+# Draft Battle
+[button:
+]
+YOU
+You
+Silver · Rating 1000
+0 pts
+## Draft Battle
+€100M. 2 minutes. Build your XI, link the chemistry, win 3 of 5 attribute battles.
+[button: BOT · Easy] [button: BOT · Medium] [button: BOT · Hard]
+[button: Find opponent]
+Play vs a friend · 2 devices
+Create a room and send the code to your friend. Both phones draft the same 2:00 at the same time — squads stay hidden until both submit.
+[button: Create room]
+[input text: ENTER CODE]
+[button: Join room]
+How it works
+1
+Draft in 2:00
+Tap a spot on the pitch and pick. €100M budget, 4-3-3, no duplicates.
+€100M
+2
+Link chemistry
+Connected teammates: same club +2, same league +1. Bonus capped at +8.
++8 max
+3
+Win the battle
+Attacking, Technical, Tactical, Defending, Creativity — first to 3 takes it.
+3 / 5
+Match settings
+Formation
+4-3-3
+Budget
+€100M
+Draft time
+2:00
+Players in database
+240
+[hidden] ## Your room
+[hidden] Send this code to your friend. The draft starts automatically when they join.
+[hidden] ·····
+[hidden] Connecting…
+[hidden] [button: Copy invite link] [button: Cancel]
+[hidden] YOU
+[hidden] ## Finding opponent…
+[hidden] Searching for a BOT · Medium opponent near your rating.
+[hidden] 0:00
+[hidden] [button: Cancel]
+[hidden] ## Match found!
+[hidden] Both sides draft at the same time. Opponent squad stays hidden.
+[hidden] YOU
+[hidden] You
+[hidden] Rating 1000
+[hidden] VS
+[hidden] BOT
+[hidden] BOT · Medium
+[hidden] Rating 1000
+[hidden] Budget
+[hidden] €100M each
+[hidden] Draft time
+[hidden] 2:00
+[hidden] Draft starts in
+[hidden] 3
+[hidden] YOU
+[hidden] You 0/11 picked
+[hidden] Draft time
+[hidden] 2:00
+[hidden] BOT
+[hidden] BOT · Medium drafting…
+[hidden] Budget left
+[hidden] €100M
+[hidden] spent €0M
+[hidden] [button: Chemistry +0 ⓘ]
+[hidden] [button:
+[hidden] +
+[hidden] GK
+[hidden] ] [button:
+[hidden] +
+[hidden] LB
+[hidden] ] [button:
+[hidden] +
+[hidden] CB
+[hidden] ] [button:
+[hidden] +
+[hidden] CB
+[hidden] ] [button:
+[hidden] +
+[hidden] RB
+[hidden] ] [button:
+[hidden] +
+[hidden] CDM
+[hidden] ] [button:
+[hidden] +
+[hidden] CM
+[hidden] ] [button:
+[hidden] +
+[hidden] CM
+[hidden] ] [button:
+[hidden] +
+[hidden] LW
+[hidden] ] [button:
+[hidden] +
+[hidden] ST
+[hidden] ] [button:
+[hidden] +
+[hidden] RW
+[hidden] ]
+[hidden] [button: Auto-fill] [button: Clear] [button: Submit team (0/11)]
+[hidden] ## Team locked ✓
+[hidden] Waiting for opponent to finish drafting…
+[hidden] YOU
+[hidden] You
+[hidden] Chemistry +0
+[hidden] VS
+[hidden] BOT
+[hidden] BOT
+[hidden] drafting…
+[hidden] Battle · You – BOT
+[hidden] YOU
+[hidden] You
+[hidden] 0 pts
+[hidden] 0 - 0
+[hidden] BOT
+[hidden] BOT
+[hidden] 0 pts
+[hidden] ### Team attributes
+[hidden] You
+[hidden] BOT
+[hidden] [button: Skip animation ⏭]
+[hidden] [button: End] [button: New match]
+[hidden] Leaderboard · this session
+[hidden] Divisions
+[hidden] Bronze
+[hidden] 0–999
+[hidden] Silver
+[hidden] 1000–1199
+[hidden] Gold
+[hidden] 1200–1399
+[hidden] Platinum
+[hidden] 1400–1599
+[hidden] Diamond
+[hidden] 1600–1799
+[hidden] Elite
+[hidden] 1800–1999
+[hidden] Champion
+[hidden] 2000+
+[hidden] Match history · this session
+[hidden] YOU
+[hidden] You
+[hidden] Silver · Rating 1000
+[hidden] 0 pts
+[hidden] Settings
+[hidden] Default opponent
+[hidden] Used when you tap Find opponent
+[hidden] [select: = BOT · Easy | BOT · Medium* | BOT · Hard]
+[hidden] How to play
+[hidden] Rules, chemistry and battle scoring
+[hidden] [button: Open]
+[button:
+Home] [button:
+Leaderboard] [button:
+History] [button:
+Profile]
+[hidden] ## Victory!
+[hidden] YOU
+[hidden] 0 pts
+[hidden] ›
+[hidden] BOT
+[hidden] 0 pts
+[hidden] Points
+[hidden] [button: New match] [button: Share result ⤴] [button: View squads]

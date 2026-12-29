@@ -1,0 +1,8 @@
+{
+  "description": "A football squad drafting game where the player builds an eleven within a budget and time limit, then compares five team attribute categories against an opponent.",
+  "entry": "index.html",
+  "name": "Draft Battle",
+  "platformVersion": 15,
+  "runtime": "static",
+  "slug": "draft-battle"
+}

@@ -1,0 +1,191 @@
+[button:
+]
+# Battle Draft
+[button:
+] [button:
+]
+[button: PLAYER] [button: ACHIEVEMENTS] [button: LEADERBOARD]
+YOU
+You
+[button:
+]
+0 pts
+[button: Rookie ›]
+[button: Play Match]
+[button: BOT · Easy] [button: BOT · Medium] [button: BOT · Hard]
+Your formation
+[button: 4-3-3] [button: 4-4-2] [button: 4-2-3-1] [button: 3-5-2] [button: 5-3-2]
+[button: Friendly match]
+[hidden] 2 devices: create a room, send the code to your friend. Both draft the same 2:00 — squads stay hidden until both submit.
+[hidden] [button: Create room]
+[hidden] [input text: ENTER CODE]
+[hidden] [button: Join room]
+Season info
+Dec 29 – Jan 28
+Win matches to climb from Rookie — €200M · 2:00 draft · 5 formations · 3 refreshes
+Power-ups
+[button:
+5x All-in
+Go all-in on your strongest categories — chemistry links add up to +2 only — attributes decide.
+] [button:
+3x Refresh
+3 refreshes every game — each one brings brand-new random players for every spot you have not picked yet. Picked players stay. After 3, no more.
+]
+How it works
+1
+Draft in 2:00
+Fresh 24 every battle: GK3 LB2 CB3 RB2 CDM2 CM4 LW3 ST3 RW2 — extra midfielders and attackers, 3+ choices at every slot (GK too), 6 top stars, 6 mid, 6 good, 6 random, only Real/Atlético/Barça/Premier League/PSG/Bayern/Al-Nassr/Al-Hilal/Inter Miami. €200M. Pick from 5 formations and change anytime while drafting — tap the formation pill. 3 refreshes per game for new random players.
+€200M
+2
+Link chemistry
+Connected teammates: same club +0.5, same league +0.25. Bonus capped at +2, so chemistry never decides the match.
++2 max
+3
+Win the battle
+Attacking, Technical, Tactical, Defending, Creativity — first to 3 takes it.
+3 / 5
+[hidden] ## Your room
+[hidden] Send this code to your friend. The draft starts automatically when they join.
+[hidden] ·····
+[hidden] Connecting…
+[hidden] [button: Copy invite link] [button: Cancel]
+[hidden] YOU
+[hidden] ## Finding opponent…
+[hidden] Searching for an opponent near your rating.
+[hidden] 0:00
+[hidden] [button: Cancel]
+[hidden] YOU
+[hidden] 0 pts
+[hidden] Rookie
+[hidden] BOT
+[hidden] 0 pts
+[hidden] Rating 1000
+[hidden] Playing against BOT · Medium
+[hidden] ## OPPONENT FOUND!
+[hidden] €200M each · 2:00 draft · squads hidden
+[hidden] 3
+[hidden] ## Choose players
+[hidden] Fresh 24 — GK3 · LB2 · CB3 · RB2 · CDM2 · CM4 · LW3 · ST3 · RW2 · extra midfield + attack
+[hidden] Budget: €200.0 M
+[hidden] [button: ↻ Refresh 3/3] [button: 4-3-3 ▾]
+[hidden] [button:
+[hidden] +
+[hidden] GK
+[hidden] ] [button:
+[hidden] +
+[hidden] LB
+[hidden] ] [button:
+[hidden] +
+[hidden] CB
+[hidden] ] [button:
+[hidden] +
+[hidden] CB
+[hidden] ] [button:
+[hidden] +
+[hidden] RB
+[hidden] ] [button:
+[hidden] +
+[hidden] CDM
+[hidden] ] [button:
+[hidden] +
+[hidden] CM
+[hidden] ] [button:
+[hidden] +
+[hidden] CM
+[hidden] ] [button:
+[hidden] +
+[hidden] LW
+[hidden] ] [button:
+[hidden] +
+[hidden] ST
+[hidden] ] [button:
+[hidden] +
+[hidden] RW
+[hidden] ]
+[hidden] spent €0M
+[hidden] [button: Chemistry +0]
+[hidden] 0/11 picked
+[hidden] YOU
+[hidden] 0 pts
+[hidden] VS BOT · Medium
+[hidden] BOT
+[hidden] 0 pts
+[hidden] 2:00
+[hidden] 2:00
+[hidden] [button: My 24] [button: Auto] [button: Clear] [button: Next (0/11)]
+[hidden] Budget: €0.0 M
+[hidden] ## Your players for this match
+[hidden] 24 players — GK3 LB2 CB3 RB2 CDM2 CM4 LW3 ST3 RW2 · extra midfielders + attackers · 3+ choices at every slot · 6 top stars · 6 mid · 6 good · 6 random. Cream = in your XI.
+[hidden] POS
+[hidden] VAL
+[hidden] ATT
+[hidden] TEC
+[hidden] TAC
+[hidden] DEF
+[hidden] CRE
+[hidden] 2:00
+[hidden] 2:00
+[hidden] [button: Next]
+[hidden] ## Team locked ✓
+[hidden] Waiting for opponent to finish drafting…
+[hidden] YOU
+[hidden] You
+[hidden] Chemistry +0
+[hidden] VS
+[hidden] BOT
+[hidden] BOT
+[hidden] drafting…
+[hidden] Battle · You – BOT
+[hidden] YOU
+[hidden] You
+[hidden] 0 pts
+[hidden] 0 - 0
+[hidden] BOT
+[hidden] BOT
+[hidden] 0 pts
+[hidden] ### Team attributes
+[hidden] You
+[hidden] BOT
+[hidden] [button: Skip animation ⏭]
+[hidden] [button: End] [button: New match]
+[hidden] Leaderboard · this session
+[hidden] Divisions
+[hidden] Bronze
+[hidden] 0–999
+[hidden] Silver
+[hidden] 1000–1199
+[hidden] Gold
+[hidden] 1200–1399
+[hidden] Platinum
+[hidden] 1400–1599
+[hidden] Diamond
+[hidden] 1600–1799
+[hidden] Elite
+[hidden] 1800–1999
+[hidden] Champion
+[hidden] 2000+
+[hidden] Match history · this session
+[hidden] YOU
+[hidden] You
+[hidden] Silver · Rating 1000
+[hidden] 0 pts
+[hidden] Settings
+[hidden] Default opponent
+[hidden] Used when you tap Find opponent
+[hidden] [select: = BOT · Easy | BOT · Medium* | BOT · Hard]
+[hidden] How to play
+[hidden] Rules, chemistry and battle scoring
+[hidden] [button: Open]
+[hidden] [button:
+[hidden] Home] [button:
+[hidden] Leaderboard] [button:
+[hidden] History] [button:
+[hidden] Profile]
+[hidden] ## Victory!
+[hidden] YOU
+[hidden] 0 pts
+[hidden] ›
+[hidden] BOT
+[hidden] 0 pts
+[hidden] Points
+[hidden] [button: New match] [button: Share result ⤴] [button: View squads]

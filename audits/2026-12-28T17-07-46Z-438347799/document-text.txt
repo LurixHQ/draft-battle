@@ -1,0 +1,99 @@
+Draft Battle
+You get €100M and 2 minutes. Build your XI in a 4-3-3, link the chemistry, then win at least 3 of 5 attribute battles against the bot.
+Budget €100M
+Time 2:00
+Formation 4-3-3
+Win 3 / 5 categories
+[button: BOT · Easy] [button: BOT · Medium] [button: BOT · Hard]
+[button: START DRAFT]
+1
+Draft fast
+Tap a position on the pitch, search and pick. Every pick comes out of your €100M — no duplicates, no overspending.
+2
+Link chemistry
+Connected teammates from the same club earn +2, same league +1. Chemistry boosts all five categories, up to +8.
+3
+Win the battle
+Attacking, Technical, Tactical, Defending and Creativity are compared one by one. First to 3 categories takes it.
+[hidden] Time left
+[hidden] 2:00
+[hidden] Remaining
+[hidden] €100M
+[hidden] Spent
+[hidden] €0M
+[hidden] Squad
+[hidden] 0/11
+[hidden] [button:
+[hidden] Chemistry ⓘ
+[hidden] +0]
+[hidden] [button:
+[hidden] GK
+[hidden] +
+[hidden] tap to pick
+[hidden] ] [button:
+[hidden] LB
+[hidden] +
+[hidden] tap to pick
+[hidden] ] [button:
+[hidden] CB
+[hidden] +
+[hidden] tap to pick
+[hidden] ] [button:
+[hidden] CB
+[hidden] +
+[hidden] tap to pick
+[hidden] ] [button:
+[hidden] RB
+[hidden] +
+[hidden] tap to pick
+[hidden] ] [button:
+[hidden] CDM
+[hidden] +
+[hidden] tap to pick
+[hidden] ] [button:
+[hidden] CM
+[hidden] +
+[hidden] tap to pick
+[hidden] ] [button:
+[hidden] CM
+[hidden] +
+[hidden] tap to pick
+[hidden] ] [button:
+[hidden] LW
+[hidden] +
+[hidden] tap to pick
+[hidden] ] [button:
+[hidden] ST
+[hidden] +
+[hidden] tap to pick
+[hidden] ] [button:
+[hidden] RW
+[hidden] +
+[hidden] tap to pick
+[hidden] ]
+[hidden] ## Pick a position
+[hidden] Tap any slot on the pitch to see eligible players. Same-club links on connected slots build chemistry.
+[hidden] Search name
+[hidden] [input search: e.g. Haaland, Pedri…]
+[hidden] Club
+[hidden] [select: = All clubs* | AC Milan | Ajax | Arsenal | Aston Villa | Atlético Madrid | Barcelona | Bayern München | Chelsea | Dortmund | Inter | Juventus | Leverkusen | Lille | Liverpool | Man City | Man United | Marseille | Monaco | Napoli | Newcastle | PSG | PSV | Porto | RB Leipzig | Real Madrid | Sevilla | Sporting CP | Tottenham]
+[hidden] League
+[hidden] [select: = All leagues* | Bundesliga | Eredivisie | La Liga | Ligue 1 | Premier League | Primeira Liga | Serie A]
+[hidden] Nationality
+[hidden] [select: = All nations* | Argentina | Austria | Belgium | Brazil | Canada | Colombia | Croatia | Denmark | Ecuador | Egypt | England | France | Georgia | Germany | Hungary | Italy | Japan | Morocco | Netherlands | Nigeria | Norway | Poland | Portugal | Scotland | Senegal | Slovenia | South Korea | Spain | Sweden | Switzerland | Türkiye | Uruguay]
+[hidden] Position
+[hidden] [select: = Eligible only* | GK | LB | CB | RB | CDM | CM | LW | ST | RW]
+[hidden] Min €M
+[hidden] [input number: 1]
+[hidden] Max €M
+[hidden] [input number: 20]
+[hidden] Sort by
+[hidden] [select: = Highest overall* | Lowest price | Highest price | Highest attacking | Highest technical | Highest tactical | Highest defending | Highest creativity]
+[hidden] Budget
+[hidden] [button: Affordable only]
+[hidden] [button: Auto-fill] [button: Clear] [button: Submit team (0/11)]
+[hidden] You
+[hidden] 0 – 0
+[hidden] BOT
+[hidden] [button: Skip animation ⏭]
+[hidden] [button: Play again] [button: Share result] [button: Home]
